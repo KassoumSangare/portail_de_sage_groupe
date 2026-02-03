@@ -82,9 +82,6 @@ Route::middleware(['admin'])->prefix('admin')->group(function () {
         route::post('update/{id}', 'update')->name('module.update');
         route::delete('delete/{id}', 'delete')->name('module.delete');
     });
-
-
- 
 });
 
 
@@ -92,11 +89,11 @@ Route::middleware(['admin'])->prefix('admin')->group(function () {
 
 
 
+// ####################################################################################################################################
+// Frontend
+// ####################################################################################################################################
 
+Route::controller(BaseController::class)->group(function () {
 
-
-
-
-
-
-
+    Route::get('', 'index')->name('sages_gropupe.index');
+});
